@@ -56,7 +56,7 @@ let
   # alongside the version. All three come from the stable channel manifest --
   # see ./update.sh.
   downloadBase = "https://downloads.cursor.com/grokbot/stable";
-  buildId = "b7c6a05d82b157970fbf2382ac471b2de739bf00";
+  buildId = "18375552e40bd4e76c99b1e8d21b82c39d0a7ba6";
 
   # Shared libraries the bundled Chromium dlopen()s at runtime rather than
   # linking against, so autoPatchelfHook cannot discover them on its own.
@@ -76,14 +76,14 @@ let
 in
 stdenv.mkDerivation (finalAttrs: {
   pname = "grok-bot";
-  version = "1.12.1";
+  version = "1.13.1";
   # Upstream has used both Grok_Bot_<version>.deb and
   # grok-bot_<version>_amd64.deb; ./update.sh writes whichever the CDN serves.
   debFile = "grok-bot_${finalAttrs.version}_amd64.deb";
 
   src = fetchurl {
     url = "${downloadBase}/${buildId}/linux/x64/${finalAttrs.debFile}";
-    hash = "sha256-QS+VvQ6yH0KGnibusr0l8W/CAqanZ+pSUdCWtc7SBwk=";
+    hash = "sha256-pXfU+NK4cc0esOTFsrluBMoP2nftNxH1yxbdcsU5P+s=";
   };
 
   nativeBuildInputs = [
