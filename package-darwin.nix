@@ -6,11 +6,11 @@
 }:
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "grok-bot";
-  version = "1.15.0";
+  version = "1.15.1";
 
   src = fetchurl {
     url = "https://downloads.cursor.com/grokbot/stable/darwin-arm64/${finalAttrs.version}/Grok_Bot_${finalAttrs.version}.zip";
-    hash = "sha256-VmbSzyCdmuYdLQs5J/cMulEjku+FDzAcLcH/qvjKpKs=";
+    hash = "sha256-sYIbjAF6oVeSpaDKAijrlyNe9ShGjEOwVlCxaGjGFxw=";
   };
 
   nativeBuildInputs = [ unzip ];
